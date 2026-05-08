@@ -1,0 +1,293 @@
+import { StyleSheet } from "react-native";
+
+export const COLORS = {
+  primary: "#5338ff",
+  secondary: "#8E2DE2",
+  gradientStart: "#5338ff",
+  gradientEnd: "#8E2DE2",
+
+  background: "#F2F4F7",
+  cardBg: "#FFFFFF",
+  borderColor: "#E2E8F0",
+
+  white: "#FFFFFF",
+  textPrimary: "#1A1A24",
+  textMedium: "#6B6B76",
+  textLight: "#A0A0AB",
+
+  danger: "#FF3B30",
+  dangerLight: "#FFEBEE",
+  success: "#34C759",
+  warning: "#FFCC00",
+
+  shadowBase: "rgba(0, 0, 0, 0.06)",
+  shadowGlow: "rgba(83, 56, 255, 0.2)",
+};
+
+export const SIZES = {
+  paddingSmall: 8,
+  paddingMedium: 16,
+  paddingLarge: 24,
+  borderRadius: 16,
+  borderRadiusLarge: 24,
+  fontSmall: 13,
+  fontMedium: 16,
+  fontLarge: 18,
+  fontTitle: 28,
+  fabSize: 64,
+};
+
+export const listStyles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: COLORS.background,
+  },
+  searchContainer: {
+    padding: SIZES.paddingMedium,
+    paddingTop: SIZES.paddingLarge,
+    backgroundColor: "transparent",
+  },
+  searchInput: {
+    backgroundColor: COLORS.cardBg,
+    borderWidth: 1,
+    borderColor: COLORS.borderColor,
+    borderRadius: SIZES.borderRadiusLarge,
+    padding: SIZES.paddingMedium,
+    fontSize: SIZES.fontMedium,
+    color: COLORS.textPrimary,
+    elevation: 2,
+    shadowColor: COLORS.shadowBase,
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 1,
+    shadowRadius: 8,
+  },
+  list: {
+    padding: SIZES.paddingMedium,
+    paddingBottom: 10,
+  },
+  card: {
+    backgroundColor: COLORS.cardBg,
+    borderRadius: SIZES.borderRadius,
+    padding: SIZES.paddingMedium,
+    marginBottom: 16,
+    borderWidth: 1,
+    borderColor: COLORS.borderColor,
+    elevation: 3,
+    shadowColor: COLORS.shadowBase,
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 1,
+    shadowRadius: 12,
+  },
+  cardTitle: {
+    fontSize: SIZES.fontLarge,
+    fontWeight: "800",
+    color: COLORS.textPrimary,
+    letterSpacing: 0.5,
+  },
+  cardDetail: {
+    fontSize: SIZES.fontSmall + 1,
+    color: COLORS.textMedium,
+    marginTop: 6,
+  },
+  cardMeta: {
+    fontSize: SIZES.fontSmall,
+    color: COLORS.primary,
+    marginTop: 8,
+    fontWeight: "600",
+    textTransform: "uppercase",
+  },
+  emptyText: {
+    textAlign: "center",
+    marginTop: 80,
+    color: COLORS.textLight,
+    fontSize: SIZES.fontMedium,
+    fontStyle: "italic",
+  },
+  fab: {
+    position: "absolute",
+    bottom: SIZES.paddingLarge,
+    right: SIZES.paddingLarge,
+    width: SIZES.fabSize,
+    height: SIZES.fabSize,
+    borderRadius: SIZES.fabSize / 2,
+    overflow: "hidden",
+    elevation: 8,
+    shadowColor: COLORS.primary,
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.4,
+    shadowRadius: 12,
+  },
+  fabContent: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  fabText: {
+    color: COLORS.white,
+    fontSize: 32,
+    fontWeight: "300",
+    marginTop: -2,
+  },
+});
+
+export const detailStyles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: COLORS.background,
+    padding: SIZES.paddingLarge,
+  },
+  card: {
+    backgroundColor: COLORS.cardBg,
+    borderRadius: SIZES.borderRadiusLarge,
+    padding: SIZES.paddingLarge,
+    borderWidth: 1,
+    borderColor: COLORS.borderColor,
+    elevation: 3,
+    shadowColor: COLORS.shadowBase,
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 1,
+    shadowRadius: 12,
+  },
+  title: {
+    fontSize: SIZES.fontTitle,
+    fontWeight: "900",
+    color: COLORS.textPrimary,
+    marginBottom: SIZES.paddingLarge,
+    letterSpacing: -0.5,
+  },
+  field: {
+    marginBottom: SIZES.paddingMedium,
+    borderBottomWidth: 1,
+    borderBottomColor: COLORS.borderColor,
+    paddingBottom: SIZES.paddingSmall,
+  },
+  label: {
+    fontSize: SIZES.fontSmall,
+    color: COLORS.textMedium,
+    fontWeight: "700",
+    textTransform: "uppercase",
+    letterSpacing: 1.5,
+  },
+  value: {
+    fontSize: SIZES.fontLarge,
+    color: COLORS.textPrimary,
+    marginTop: 6,
+    fontWeight: "500",
+  },
+  buttonContainer: {
+    flexDirection: "row",
+    marginTop: SIZES.paddingLarge,
+    gap: 16,
+  },
+  editButton: {
+    flex: 1,
+    height: 56,
+    borderRadius: SIZES.borderRadius,
+    overflow: "hidden",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  editButtonContent: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  editButtonText: {
+    color: COLORS.white,
+    fontSize: SIZES.fontMedium,
+    fontWeight: "bold",
+    letterSpacing: 1,
+  },
+  deleteButton: {
+    flex: 1,
+    height: 56,
+    backgroundColor: COLORS.dangerLight,
+    borderRadius: SIZES.borderRadius,
+    justifyContent: "center",
+    alignItems: "center",
+    borderWidth: 1,
+    borderColor: COLORS.danger,
+  },
+  deleteButtonText: {
+    color: COLORS.danger,
+    fontSize: SIZES.fontMedium,
+    fontWeight: "bold",
+    letterSpacing: 1,
+  },
+});
+
+export const formStyles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: COLORS.background,
+  },
+  scrollContent: {
+    padding: SIZES.paddingLarge,
+  },
+  title: {
+    fontSize: SIZES.fontTitle,
+    fontWeight: "800",
+    color: COLORS.textPrimary,
+    marginBottom: SIZES.paddingLarge,
+  },
+  inputGroup: {
+    marginBottom: SIZES.paddingLarge,
+  },
+  label: {
+    fontSize: SIZES.fontSmall,
+    fontWeight: "700",
+    color: COLORS.textMedium,
+    marginBottom: 8,
+    textTransform: "uppercase",
+    letterSpacing: 1,
+  },
+  input: {
+    backgroundColor: COLORS.cardBg,
+    borderWidth: 1,
+    borderColor: COLORS.borderColor,
+    borderRadius: SIZES.borderRadius,
+    padding: SIZES.paddingMedium,
+    fontSize: SIZES.fontMedium,
+    color: COLORS.textPrimary,
+  },
+  inputFocused: {
+    borderColor: COLORS.primary,
+    backgroundColor: COLORS.cardBg,
+  },
+  saveButton: {
+    height: 60,
+    borderRadius: SIZES.borderRadius,
+    marginTop: SIZES.paddingLarge,
+    overflow: "hidden",
+  },
+  saveButtonContent: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  saveButtonDisabled: {
+    backgroundColor: COLORS.borderColor,
+    borderWidth: 0,
+  },
+  saveButtonText: {
+    color: COLORS.white,
+    fontSize: SIZES.fontLarge,
+    fontWeight: "bold",
+    letterSpacing: 1,
+  },
+  cancelButton: {
+    height: 60,
+    justifyContent: "center",
+    alignItems: "center",
+    borderRadius: SIZES.borderRadius,
+    marginTop: SIZES.paddingMedium,
+    backgroundColor: "transparent",
+    borderWidth: 1,
+    borderColor: COLORS.borderColor,
+  },
+  cancelButtonText: {
+    color: COLORS.textMedium,
+    fontSize: SIZES.fontMedium,
+    fontWeight: "600",
+  },
+});
